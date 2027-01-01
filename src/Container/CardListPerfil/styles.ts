@@ -20,7 +20,7 @@ export const BannerContainer = styled.div`
     left: 0;
     width: 100%;
     height: 100%;
-    background-color: ${theme.cores.sobreposicao};
+    background-color: ${theme.cores.sobreposicao2};
     content: "";
   }
 
@@ -40,7 +40,7 @@ export const CardListContainer = styled.div`
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
   column-gap: 32px;
-  row-gap: 40px;
+  row-gap: 32px;
 
   background-color: ${theme.cores.fundo};
 `;

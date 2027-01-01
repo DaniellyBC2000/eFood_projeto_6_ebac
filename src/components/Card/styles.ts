@@ -20,14 +20,16 @@ export const ContainerTags = styled.div`
 
 export const CardImage = styled.div<CardProps>`
   width: 100%;
-  border 1px solid transparent;
+  box-sizing: border-box;
+  border: 1px solid transparent;
   background-color: ${(props) =>
     props.card === "primaria" ? "" : theme.cores.texto};
-  height: ${(props) => (props.card === "primaria" ? "300px" : "200px")};
+  height: ${(props) => (props.card === "primaria" ? "217px" : "175px")};
   padding: ${(props) => (props.card === "primaria" ? 0 : "8px 8px 0 8px")};
 `;
 
 export const Cover = styled.img`
+  display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -48,7 +50,7 @@ export const CardContent = styled.div<CardProps>`
 export const CardHeader = styled.header`
   display: flex;
   justify-content: space-between;
-  align-itens: center;
+  align-items: center;
   margin-bottom: 16px;
 `;
 

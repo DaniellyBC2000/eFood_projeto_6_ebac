@@ -5,6 +5,7 @@ cores: {
     fundo: "#FFF8F2",
     branco: "#FFF",
     sobreposicao: "rgba(0, 0, 0, 0.8)",
+    sobreposicao2: "rgba(0,0,0,0.5)"
 },
 
 fontTamanhos: {
